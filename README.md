@@ -19,7 +19,7 @@ Does a moving-average strategy give better risk-adjusted returns than buying and
 
 ## Data
 
-`data/vn_daily.csv`: daily adjusted prices (thousand VND) of FPT, VCB, HPG, VNM, MWG, MBB, SSI, VIC, GAS, CTG and the VN-Index, from the VCI source via the `vnstock` library, provided as a cleaned file by mentor. Data starts in mid-2014; the backtest starts on 1 January 2016 so that the 200-day moving average has enough history.
+`data/vn_daily.csv`: daily adjusted prices (thousand VND) of FPT, VCB, HPG, VNM, MWG, MBB, SSI, VIC, GAS, CTG and the VN-Index, from the VCI source via the `vnstock` library, provided as a cleaned file by the project mentor. Data starts in mid-2014; the backtest starts on 1 January 2016 so that the 200-day moving average has enough history.
 
 ## Method
 
@@ -79,7 +79,7 @@ The golden cross is shown after fees and tax. The benchmarks have no trading cos
 **What supports the rule**
 
 - It lost less when the market fell: −7.3% in 2022, against −23.9% for buy-and-hold.
-- Fees and tax cost little: CAGR 16.1% → 15.7% (about 0.3 percentage points per year); Sharpe 1.06 → 1.04.
+- Fees and tax cost little: CAGR 16.07% → 15.73% (about 0.3 percentage points per year); Sharpe 1.06 → 1.04.
 - T+2 had no effect: Sharpe 1.04 with T+0, T+2 or T+3 settlement.
 
 **What counts against it**
@@ -109,7 +109,6 @@ AI assistance: Claude (Anthropic) was used to combine the lab code into `qlab.py
 
 ## References
 
-- Brock, W., Lakonishok, J., & LeBaron, B. (1992). Simple technical trading rules and the stochastic properties of stock returns. *Journal of Finance*, 47(5), 1731–1764.
 - Bailey, D. H., & López de Prado, M. (2014). The deflated Sharpe ratio: correcting for selection bias, backtest overfitting and non-normality. *Journal of Portfolio Management*, 40(5), 94–107.
 
 ## License
