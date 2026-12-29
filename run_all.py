@@ -28,7 +28,7 @@ S = q.START
 
 # 2. Main result: golden cross 50/200 vs benchmarks -------------------------------------
 port, per = q.run_portfolio(q.golden, stocks, ret)
-hold_ew = ret.loc[S:].mean(axis=1)                         # equal weight, rebalanced daily (course benchmark)
+hold_ew = ret.loc[S:].mean(axis=1)                         # equal weight, rebalanced daily (main benchmark)
 hold_true = q.buy_and_hold_no_rebalance(stocks)            # equal weight on day 1, never rebalanced
 hold_idx = vnindex.pct_change().loc[S:]                    # VN-Index (reference only, not directly investable)
 nets = {
