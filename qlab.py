@@ -1,7 +1,6 @@
 """qlab.py - every function used in the project, defined once.
 
-The functions come from Lab 01-05 of the course "Du an Quant cho Ho so Du hoc".
-run_all.py imports this file and runs the whole study in order.
+The core functions come from lab notebooks provided by the project mentor (see README, Acknowledgements).
 """
 from pathlib import Path
 
