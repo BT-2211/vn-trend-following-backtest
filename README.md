@@ -1,4 +1,4 @@
-# Long-Only Trend-Following in Vietnamese Equities under T+2 Settlement and Trading Costs
+# Backtesting in Vietnam Equities: Long-Only Trend-Following under T+2 Settlement and Cost Constraints
 
 Backtest of moving-average trend-following rules (main case: the 50/200 golden cross) on 10 large HOSE stocks, 2016–2026, simulating the trading rules of the Vietnamese stock market.
 
