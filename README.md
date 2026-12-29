@@ -19,7 +19,7 @@ Does a moving-average strategy give better risk-adjusted returns than buying and
 
 ## Data
 
-`data/vn_daily.csv`: daily adjusted prices (thousand VND) of FPT, VCB, HPG, VNM, MWG, MBB, SSI, VIC, GAS, CTG and the VN-Index, from the VCI source via the `vnstock` library, provided as a cleaned file by the course. Data starts in mid-2014; the backtest starts on 1 January 2016 so that the 200-day moving average has enough history.
+`data/vn_daily.csv`: daily adjusted prices (thousand VND) of FPT, VCB, HPG, VNM, MWG, MBB, SSI, VIC, GAS, CTG and the VN-Index, from the VCI source via the `vnstock` library, provided as a cleaned file by mentor. Data starts in mid-2014; the backtest starts on 1 January 2016 so that the 200-day moving average has enough history.
 
 ## Method
 
@@ -95,7 +95,7 @@ The golden cross is shown after fees and tax. The benchmarks have no trading cos
 - All orders fill at the ATC price: no slippage, no 100-share lot size, no limit-down days where selling is impossible.
 - Cash earns no interest.
 - One period (2016–2026).
-- The 21-rule comparison uses 15 moving-average pairs from the course's robustness lab and 6 price-above-average rules. It was run after the 50/200 rule was fixed, as a check, not to pick a better rule.
+- The 21-rule comparison uses 15 moving-average pairs from the robustness lab and 6 price-above-average rules. It was run after the 50/200 rule was fixed, as a check, not to pick a better rule.
 - T+2 is used for the whole period, although before 29 August 2022 shares could only be sold from T+3. Re-running with T+3 gives the same Sharpe ratio for the golden cross (1.04).
 - The 10-stock portfolio averages daily returns, i.e. it is rebalanced to equal weights every day without rebalancing costs. `baseline_stats.csv` also reports a true buy-and-hold (no rebalancing) for comparison.
 - The short-selling comparison is hypothetical and simplified: it ignores borrowing costs and T+2 for short positions.
@@ -103,7 +103,7 @@ The golden cross is shown after fees and tax. The benchmarks have no trading cos
 
 ## Acknowledgements
 
-Developed during the one-to-one course "Quant Project for Study-Abroad Applications" under the mentorship of Nguyen Van Thanh. The lab notebooks and core functions come from the course materials; `qlab.py` and `run_all.py` combine them into one pipeline.
+Completed under the one-to-one mentorship of Nguyen Van Thanh, who taught the theory and provided the lab notebooks and the cleaned data file. The core functions come from those notebooks; `qlab.py` and `run_all.py` combine them into one pipeline.
 
 AI assistance: Claude (Anthropic) was used to combine the lab code into `qlab.py` and `run_all.py`, to assemble the 21-rule comparison, to draft this README and to edit the report.
 
