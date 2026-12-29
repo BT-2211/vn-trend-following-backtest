@@ -15,7 +15,7 @@ Does a moving-average strategy give better risk-adjusted returns than buying and
 | Next-day execution | The signal uses the close of day *t*, so the order fills at the ATC (closing auction) of day *t+1* |
 | T+2 settlement | Shares bought on day *T* can only be sold from day *T+2* |
 | Long-only | No short selling: the holding is either the stock (1) or cash (0) |
-| Fees and tax | 0.15% brokerage on buys, 0.15% brokerage + 0.10% personal income tax on sells (0.40% per round trip) |
+| Fees and tax | Assumed 0.15% brokerage on buys and on sells, plus 0.10% personal income tax on sells |
 
 ## Data
 
